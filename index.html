@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHP 工具 · 官方下载</title>
+<style>
+  :root{--bd:#e3e8ef;--pri:#1565C0;--dim:#667}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f5f7fa;color:#1a2233;font:15px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:920px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:24px;margin:0 0 6px}
+  .sub{color:var(--dim);margin:0 0 24px}
+  .tip{background:#e8f1fc;border:1px solid #bcd8f5;border-radius:8px;padding:12px 16px;margin-bottom:22px;font-size:14px}
+  .card{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .card h2{font-size:17px;margin:0 0 4px}
+  .ver{display:inline-block;background:var(--pri);color:#fff;border-radius:4px;padding:1px 9px;font-size:13px;margin-left:6px}
+  .sum{color:#334;margin:6px 0 10px}
+  .meta{color:var(--dim);font-size:13px}
+  .links{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+  a.dl{display:inline-block;text-decoration:none;background:var(--pri);color:#fff;padding:7px 15px;border-radius:6px;font-size:14px}
+  a.dl.alt{background:#fff;color:var(--pri);border:1px solid var(--pri)}
+  a.dl:hover{opacity:.88}
+  .src{font-size:12px;color:#99a;margin-top:8px;word-break:break-all}
+  #err{color:#c62828;padding:12px;display:none}
+  footer{color:var(--dim);font-size:13px;margin-top:26px;line-height:1.9}
+  code{background:#eef2f7;padding:1px 5px;border-radius:3px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SHP 工具 · 官方下载</h1>
+  <p class="sub">手机版 / 网页版 / Win7 绿色版 / 统信 UOS 版 —— 公开仓库直链，各端「检查更新」同源。</p>
+  <div class="tip">国内用户点 <b>Gitee</b> 直链更快；GitHub 为完整镜像（含 193 MB 的 UOS 绿色版）。Android APK 与旧版同签名，<b>可直接覆盖安装</b>。</div>
+  <div id="err"></div>
+  <div id="list"><p class="sub">正在读取版本清单…</p></div>
+  <footer>
+    版本清单：<code>version.json</code> · 更新源：<a href="https://gitee.com/liu2220/shp-tool-download">Gitee</a> /
+    <a href="https://github.com/liu2220/shp-tool-download">GitHub</a><br>
+    清单格式与发版流程见仓库 README。
+  </footer>
+</div>
+<script>
+(function(){
+  var SRC=[
+    './version.json',
+    'https://gitee.com/liu2220/shp-tool-download/raw/master/version.json',
+    'https://cdn.jsdelivr.net/gh/liu2220/shp-tool-download@main/version.json',
+    'https://raw.githubusercontent.com/liu2220/shp-tool-download/main/version.json'
+  ];
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function hostOf(u){try{return new URL(u).hostname;}catch(e){return '';}}
+  function load(i){
+    if(i>=SRC.length){document.getElementById('list').innerHTML='<p class="sub">清单读取失败，请直接打开 <a href="https://gitee.com/liu2220/shp-tool-download/releases">Gitee 发行版</a> 下载。</p>';return;}
+    fetch(SRC[i],{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(render).catch(function(){load(i+1);});
+  }
+  function render(d){
+    if(!d||!d.products){load(99);return;}
+    var h='';
+    d.products.forEach(function(p){
+      var urls=p.urls||[];
+      var links=urls.map(function(u,k){
+        var isGitee=hostOf(u).indexOf('gitee.com')>=0;
+        return '<a class="dl'+(k?' alt':'')+'" href="'+esc(u)+'">'+(isGitee?'⬇ Gitee 下载':'⬇ GitHub 下载')+'</a>';
+      }).join('');
+      if(!links)links='<a class="dl" href="https://github.com/liu2220/shp-tool-download/releases">前往 Releases</a>';
+      h+='<div class="card"><h2>'+esc(p.name)+'<span class="ver">v'+esc(p.version)+'</span></h2>'+
+         '<div class="sum">'+esc(p.summary||'')+'</div>'+
+         '<div class="meta">'+esc(p.date||'')+' · '+((p.size||0)/1048576).toFixed(1)+' MB · '+esc(p.install||'')+'</div>'+
+         '<div class="links">'+links+'</div>'+
+         '<div class="src">文件：'+esc(p.file||'')+' · SHA256 '+esc((p.sha256||'').slice(0,16))+'… · '+urls.length+' 个下载源</div></div>';
+    });
+    document.getElementById('list').innerHTML=h||'<p class="sub">清单为空</p>';
+    document.title='SHP 工具 · 官方下载 ('+d.tag+')';
+  }
+  load(0);
+})();
+</script>
+</body>
+</html>
