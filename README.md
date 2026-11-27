@@ -12,12 +12,12 @@
 
 | 产品 | 当前版本 | 说明 |
 | --- | --- | --- |
-| 手机版 APK | 1.38 | 照片水印写入相册原图；拍照后在图斑上标出方向与位置 |
-| 手机版 PWA 离线包 | 1.38 | 与 APK 同源前端，静态服务器托管 |
-| 网页版 | 1.0 | FastAPI + Leaflet，功能与桌面版一致 |
-| Windows 7 绿色版 | 47.14 | 批量选中改为从所有勾选图层查找 |
-| 统信 UOS 绿色版 | 38.14 | 同上；含自带 Python，体积较大 |
-| 统信 UOS 源码版 | 38.14 | 源码包，可自行部署 |
+| 手机版 APK | 1.39 | 照片水印写入相册原图；拍照后在图斑上标出方向与位置 |
+| 手机版 PWA 离线包 | 1.39 | 与 APK 同源前端，静态服务器托管 |
+| 网页版 | 1.1 | FastAPI + Leaflet，功能与桌面版一致 |
+| Windows 7 绿色版 | 47.15 | 批量选中改为从所有勾选图层查找 |
+| 统信 UOS 绿色版 | 38.15 | 同上；含自带 Python，体积较大 |
+| 统信 UOS 源码版 | 38.15 | 源码包，可自行部署 |
 
 ## version.json 格式
 
@@ -31,13 +31,13 @@
       "id": "mobile-apk",           // 产品线标识，各端据此取自己的条目
       "name": "手机版 · APK",
       "platform": "android",
-      "version": "1.38",           // 展示用版本字符串
-      "code": 39,                  // 单调递增整数；remote.code > local.code 即有更新
+      "version": "1.39",           // 展示用版本字符串
+      "code": 40,                  // 单调递增整数；remote.code > local.code 即有更新
       "date": "2026-11-27",
       "summary": "本次更新说明",
       "install": "安装提示",
-      "file": "SHP工具_手机版_v1.38.apk",   // 中文原名（展示）
-      "asset": "SHP_tool_mobile_v1.38.apk", // Releases 附件名（ASCII）
+      "file": "SHP工具_手机版_v1.39.apk",   // 中文原名（展示）
+      "asset": "SHP_tool_mobile_v1.39.apk", // Releases 附件名（ASCII）
       "size": 3069706,
       "sha256": "...",             // 下载后可校验完整性
       "urls": ["https://gitee...", "https://github..."]  // 多源，按序尝试

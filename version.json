@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-11-27T20:34:03+08:00",
-  "tag": "v1.38",
+  "updated": "2026-11-27T20:48:28+08:00",
+  "tag": "v1.39",
   "repo": {
     "github": "https://github.com/liu2220/shp-tool-download",
     "gitee": "https://gitee.com/liu2220/shp-tool-download"
@@ -17,107 +17,107 @@
       "id": "mobile-apk",
       "name": "手机版 · APK",
       "platform": "android",
-      "version": "1.38",
-      "code": 39,
+      "version": "1.39",
+      "code": 40,
       "date": "2026-11-27",
-      "summary": "照片水印写入相册原图；拍照后在图斑上标出方向与位置",
+      "summary": "新增检测更新（公开仓库多源容错）；照片水印写入相册原图、图斑上标注拍照方向",
       "install": "下载后直接覆盖安装（同签名证书）",
-      "file": "SHP工具_手机版_v1.38.apk",
-      "asset": "SHP_tool_mobile_v1.38.apk",
-      "size": 3069706,
-      "sha256": "f5ab7ce93e4e1394f2cdff1fb6d711919812ee9b22a73557e12218492bb8b2e6",
+      "file": "SHP工具_手机版_v1.39.apk",
+      "asset": "SHP_tool_mobile_v1.39.apk",
+      "size": 3075732,
+      "sha256": "6a61616b61e42ec2fd517430dcc2c409842ee672c81fc39b01711abbbdde0ba8",
       "urls": [
-        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_mobile_v1.38.apk",
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_mobile_v1.38.apk"
+        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_mobile_v1.39.apk",
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_mobile_v1.39.apk"
       ]
     },
     {
       "id": "mobile-pwa",
       "name": "手机版 · PWA 离线包",
       "platform": "web",
-      "version": "1.38",
-      "code": 39,
+      "version": "1.39",
+      "code": 40,
       "date": "2026-11-27",
-      "summary": "与 APK 同源的前端；解压后用静态服务器托管或添加到主屏幕",
+      "summary": "与 APK 同源的前端（含检测更新）；解压后用静态服务器托管或添加到主屏幕",
       "install": "解压后部署到静态服务器 / 本地 HTTP 服务",
-      "file": "SHP工具_手机版_v1.38.zip",
-      "asset": "SHP_tool_mobile_pwa_v1.38.zip",
-      "size": 3109134,
-      "sha256": "0aaa9b7322cbb7acda8ed1ebe75a154322ddcf72ea95479d018758e42783b0ae",
+      "file": "SHP工具_手机版_v1.39.zip",
+      "asset": "SHP_tool_mobile_pwa_v1.39.zip",
+      "size": 3117542,
+      "sha256": "ffd63e14d34762f99cf114dd4f96b3474880399dafee02a3e9255d8a70868a6f",
       "urls": [
-        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_mobile_pwa_v1.38.zip",
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_mobile_pwa_v1.38.zip"
+        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_mobile_pwa_v1.39.zip",
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_mobile_pwa_v1.39.zip"
       ]
     },
     {
       "id": "web",
       "name": "网页版",
       "platform": "web",
-      "version": "1.0",
-      "code": 100,
+      "version": "1.1",
+      "code": 101,
       "date": "2026-11-27",
-      "summary": "FastAPI + Leaflet 网页版，功能与桌面版一致",
+      "summary": "新增检测更新（帮助弹窗内检查，服务端同源代理多源容错）",
       "install": "解压后 python3 server.py 启动",
       "file": "SHP工具_网页版.zip",
       "asset": "SHP_tool_web.zip",
-      "size": 8825162,
-      "sha256": "9ff260cbb0eb492e31c2eece103cdbf09a7c5bbc33b6656e865472f689999541",
+      "size": 8833380,
+      "sha256": "114292dfb6dd28b5dc7b9bc3c220eef33e44ba92a7136d27817d97f35dfd2e9d",
       "urls": [
-        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_web.zip",
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_web.zip"
+        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_web.zip",
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_web.zip"
       ]
     },
     {
       "id": "win7",
       "name": "Windows 7 绿色版",
       "platform": "windows",
-      "version": "47.14",
-      "code": 4714,
+      "version": "47.15",
+      "code": 4715,
       "date": "2026-11-27",
-      "summary": "批量选中改为从所有勾选图层查找（不再只查活动图层）",
+      "summary": "新增检测更新（帮助菜单）；批量选中从所有勾选图层查找",
       "install": "解压即用，无需安装",
       "file": "SHP_tool_Win7_portable.zip",
       "asset": "SHP_tool_Win7_portable.zip",
-      "size": 81573487,
-      "sha256": "7dc3715851779b2b6e1e7ca4457db895da8bd012a4d9a06eabc88cd7f244f434",
+      "size": 81579836,
+      "sha256": "30868cbb5c0fedb8332644500b1749dd2581e317d5f7cb52b0449e6acc2fe427",
       "urls": [
-        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_Win7_portable.zip",
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_Win7_portable.zip"
+        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_Win7_portable.zip",
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_Win7_portable.zip"
       ]
     },
     {
       "id": "uos-portable",
       "name": "统信 UOS 绿色版",
       "platform": "linux",
-      "version": "38.14",
-      "code": 3814,
+      "version": "38.15",
+      "code": 3815,
       "date": "2026-11-27",
-      "summary": "批量选中改为从所有勾选图层查找（不再只查活动图层）",
+      "summary": "新增检测更新（帮助菜单）；批量选中从所有勾选图层查找",
       "install": "解压后 ./run.sh 启动（x86-64 自带 Python；龙芯/ARM 走系统 Python3）",
       "file": "SHP工具_UOS版_绿色版.tar.gz",
       "asset": "SHP_tool_UOS_portable.tar.gz",
-      "size": 201855910,
-      "sha256": "87b88b19dccf4ca3eb6170151aa6e57ffab7b39fc0e7d08e0fcf13aeb94e0583",
+      "size": 201860503,
+      "sha256": "41b69d543fc8273d617c5a0aa13af6f07df775cb6fc5cd636a8cbf20a0264f1a",
       "urls": [
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_UOS_portable.tar.gz"
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_UOS_portable.tar.gz"
       ]
     },
     {
       "id": "uos-source",
       "name": "统信 UOS 源码版",
       "platform": "linux",
-      "version": "38.14",
-      "code": 3814,
+      "version": "38.15",
+      "code": 3815,
       "date": "2026-11-27",
-      "summary": "源码包，适合自行部署 / 二次开发",
+      "summary": "新增检测更新；源码包，适合自行部署 / 二次开发",
       "install": "解压后按 README 安装依赖运行",
       "file": "SHP工具_UOS版_源码.zip",
       "asset": "SHP_tool_UOS_source.zip",
-      "size": 11267135,
-      "sha256": "d93e66a3ea000441af36a6a630314646bae36a8358d2db11deab2f35f6504de3",
+      "size": 11273441,
+      "sha256": "e78cf2a652a61aab073113394c9fdd226e8cf9088d06a79e2db00c2f04f1327e",
       "urls": [
-        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_UOS_source.zip",
-        "https://github.com/liu2220/shp-tool-download/releases/download/v1.38/SHP_tool_UOS_source.zip"
+        "https://gitee.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_UOS_source.zip",
+        "https://github.com/liu2220/shp-tool-download/releases/download/v1.39/SHP_tool_UOS_source.zip"
       ]
     }
   ]
