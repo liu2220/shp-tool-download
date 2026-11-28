@@ -65,6 +65,13 @@ PRODUCTS = [
         "install": "解压后 python3 server.py 启动",
     },
     {
+        "id": "web-win7", "name": "网页版 · Win7 绿色版", "platform": "windows",
+        "version": "1.0", "code": 110,
+        "file": "SHP工具_网页版_Win7绿色版.zip", "asset": "SHP_tool_web_win7.zip",
+        "summary": "网页版 Win7 免安装绿色版：内置 Python 3.8 + 全部依赖，双击启动.bat 即用；脚本 GBK(ANSI)+CRLF",
+        "install": "解压后双击 启动.bat（首次自动生成管理员密码并显示）",
+    },
+    {
         "id": "win7", "name": "Windows 7 绿色版", "platform": "windows",
         "version": "47.15", "code": 4715,
         "file": "SHP_tool_Win7_portable.zip", "asset": "SHP_tool_Win7_portable.zip",
